@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI NEWS: Insight for Young Professionals</title>
+    <style>
+        /* 미니멀 & 심플 디자인을 위한 기본 스타일 */
+        body {
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9; /* 아주 밝은 회색 배경 */
+            color: #333;
+        }
+
+        /* 전문성과 신뢰성을 강조하는 헤더 */
+        header {
+            background-color: #ffffff;
+            border-bottom: 2px solid #007bff; /* 포인트 색상: 블루 */
+            padding: 20px 5%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2em;
+            color: #000;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1em;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        /* 본문 컨테이너: 중앙 정렬 및 여백 */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 5%;
+        }
+
+        /* 뉴스 섹션 제목 */
+        h2 {
+            font-size: 1.8em;
+            color: #007bff;
+            border-left: 5px solid #007bff;
+            padding-left: 15px;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        /* 뉴스 카드 레이아웃 */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* 개별 뉴스 카드 */
+        .news-card {
+            background-color: #ffffff;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* 은은한 그림자 */
+            transition: transform 0.2s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px); /* 호버 효과 */
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 이미지 플레이스홀더 (데모) */
+        .news-image {
+            width: 100%;
+            height: 180px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-size: 1.1em;
+            font-weight: 500;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* 뉴스 콘텐츠 */
+        .news-content {
+            padding: 20px;
+        }
+
+        .news-content h3 {
+            font-size: 1.25em;
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #222;
+            line-height: 1.4;
+            font-weight: 600;
+        }
+
+        .news-content p {
+            font-size: 0.9em;
+            color: #555;
+            margin-bottom: 15px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3; /* 3줄로 제한 */
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .news-content a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+        .news-meta {
+            font-size: 0.8em;
+            color: #999;
+            margin-top: 15px;
+            border-top: 1px dashed #eee;
+            padding-top: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        /* 푸터 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            border-top: 1px solid #ddd;
+            color: #777;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🤖 AI NEWS INSIGHT</h1>
+        <p>2030 청년을 위한 **가장 빠르고 정확한 AI** 트렌드 분석</p>
+    </header>
+
+    <div class="container">
+        
+        <h2>🔥 Today's Headlines</h2>
+        <div class="news-grid">
+            
+            <div class="news-card">
+                <div class="news-image">
+
+[Image of AI chip]
+</div>
+                <div class="news-content">
+                    <h3>오픈AI "미국, AI경쟁에서 중국 앞서려면 더 많은 전력 필요"</h3>
+                    <p>오픈AI는 미국이 AI 개발 경쟁에서 중국보다 앞서기 위해서는 새로운 에너지 생산 능력에 대한 투자를 대폭 확대해야 한다고 촉구했다. 전력은 AI 인프라 구축의 전략적 자산이라고 강조. </p>
+                    <div class="news-meta">
+                        <span>출처: 연합인포맥스</span>
+                        <span>2025.10.27</span>
+                    </div>
+                    <a href="#" target="_blank">기사 전문 보기 →</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <h3>전 세계 AI 안전 전문가, 서울에 모인다 '2025 인공지능 안전 서울 포럼' 개막</h3>
+                    <p>글로벌 AI 안전 전문가들이 10월 28일 서울에 모여 '보다 안전한 AI 세상을 향한 글로벌 협력'을 주제로 AI 안전 거버넌스, 평가, 레드티밍 등을 논의하는 자리를 마련했다.</p>
+                    <div class="news-meta">
+                        <span>출처: 백뉴스</span>
+                        <span>2025.10.28</span>
+                    </div>
+                    <a href="#" target="_blank">기사 전문 보기 →</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <h3>AI 내세운 네카오, 3분기 안정적 성장세... 매출 3조 돌파 임박</h3>
+                    <p>네이버와 카카오 등 국내 주요 IT 기업들이 AI와 플랫폼 효율화 노력에 힘입어 3분기에 안정적인 성장세를 보였으며, 네이버는 첫 매출 3조 돌파가 임박한 것으로 알려졌다.</p>
+                    <div class="news-meta">
+                        <span>출처: 딜사이트</span>
+                        <span>2025.10.28</span>
+                    </div>
+                    <a href="#" target="_blank">기사 전문 보기 →</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <h3>Apple, M5 칩 공개... Apple Silicon의 AI 성능을 획기적으로 향상</h3>
+                    <p>애플이 M5 칩을 탑재한 신규 MacBook Pro 14를 공개하며, 새로운 Apple Silicon을 통해 AI 성능을 획기적으로 개선하여 경쟁 우위를 확보하려는 전략을 보여주고 있다.</p>
+                    <div class="news-meta">
+                        <span>출처: Apple Newsroom</span>
+                        <span>2025.10.15</span>
+                    </div>
+                    <a href="#" target="_blank">기사 전문 보기 →</a>
+                </div>
+            </div>
+            
+        </div>
+        
+        <br>
+        
+        <h2>💡 Deep Dive AI</h2>
+        <div class="news-grid">
+            
+            <div class="news-card">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <h3>'트랜스포머' 저자가 "트랜스포머에 질린다"라고 한 이유는 무엇일까?</h3>
+                    <p>인공지능 분야의 핵심 모델인 트랜스포머 아키텍처의 저자가 현재의 AI 개발 흐름에 대해 던진 화두와 그 배경에 대한 심층 분석 기사입니다. 모델의 한계와 새로운 방향을 탐색합니다.</p>
+                    <div class="news-meta">
+                        <span>출처: AI타임스</span>
+                        <span>2025.10.24</span>
+                    </div>
+                    <a href="#" target="_blank">분석 기사 보기 →</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <h3>“직원 잘라 남긴 인건비, AI 서버 투입”…빅테크, 공격적 해고 시동</h3>
+                    <p>AI 붐을 주도하는 미국 빅테크 기업들이 AI 투자 비용 확보를 이유로 사무직 직원을 대규모로 해고하는 공격적인 구조조정을 단행하고 있으며, 그 배경과 파장이 분석됩니다.</p>
+                    <div class="news-meta">
+                        <span>출처: 매일경제</span>
+                        <span>2025.10.28</span>
+                    </div>
+                    <a href="#" target="_blank">심층 분석 →</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <div class="news-image">
+
+[Image of Coding on screen]
+</div>
+                <div class="news-content">
+                    <h3>[Developer's View] 구글, 아마추어 코딩 돕는 'AI 스튜디오' 업데이트</h3>
+                    <p>구글이 개발자 생태계 확장을 위해 초보자들도 쉽게 AI를 활용할 수 있도록 돕는 'AI 스튜디오'를 업데이트했다는 소식과 주요 기능 변화를 다룹니다. (데모 기사)</p>
+                    <div class="news-meta">
+                        <span>출처: Tech Blog</span>
+                        <span>2025.10.26</span>
+                    </div>
+                    <a href="#" target="_blank">자세히 알아보기 →</a>
+                </div>
+            </div>
+            
+            <div class="news-card">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <h3>오픈AI 공동 창립자 "AI 에이전트는 과장 광고...완성까지 10년은 걸릴 것"</h3>
+                    <p>최근 AI 분야의 뜨거운 감자인 'AI 에이전트'의 현실적인 개발 난이도와 상용화 시점에 대한 전문가의 신중한 견해를 담은 기사입니다. (데모 기사)</p>
+                    <div class="news-meta">
+                        <span>출처: Tech Review</span>
+                        <span>2025.10.22</span>
+                    </div>
+                    <a href="#" target="_blank">전문가 의견 보기 →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 AI NEWS INSIGHT. All rights reserved. | <a href="#" style="color: #007bff;">Contact Us</a></p>
+    </footer>
+
+</body>
+</html>
